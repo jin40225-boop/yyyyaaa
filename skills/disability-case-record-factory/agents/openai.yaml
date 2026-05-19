@@ -1,0 +1,4 @@
+interface:
+  display_name: "身障中心個案紀錄"
+  short_description: "讀取個案資料夾並生成身障中心社工紀錄草稿與待補清單"
+  default_prompt: "Use $disability-case-record-factory to read the provided case folder and generate a formal 身障中心個案紀錄草稿 with 待補資料."
